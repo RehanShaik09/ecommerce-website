@@ -1,5 +1,14 @@
 # Fashion Hub
 
+![Fashion Hub animated banner](https://capsule-render.vercel.app/api?type=waving&color=0:3B1728,45:9D526B,100:E9A7A7&height=220&section=header&text=FASHION%20HUB&fontSize=58&fontColor=FFF7F2&fontAlignY=38&desc=THE%20FIRST%20STEP%20IN%20MY%20WEB%20DEV%20JOURNEY&descAlignY=60&descSize=13&animation=fadeIn)
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2700&pause=950&color=C08497&center=true&vCenter=true&width=740&lines=Every+developer+starts+somewhere.;My+first+website%2C+my+first+milestone.;Built+with+HTML%2C+CSS+and+curiosity." alt="Fashion Hub typing animation" />
+
+</div>
+
+
 <div align="center">
 
 **My first website — built while learning HTML, CSS & JavaScript.**
