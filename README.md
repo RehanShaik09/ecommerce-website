@@ -1,6 +1,6 @@
 # Fashion Hub
 
-![FASHION HUB animated banner](https://raw.githubusercontent.com/RehanShaik09/ecommerce-website/main/assets/readme-banner.svg)
+![FASHION HUB animated banner](https://raw.githubusercontent.com/RehanShaik09/ecommerce-website/main/assets/readme-banner.svg?v=20261226)
 
 <div align="center">
 
