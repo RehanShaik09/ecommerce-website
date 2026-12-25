@@ -1,6 +1,6 @@
 # Fashion Hub
 
-![Fashion Hub animated banner](https://capsule-render.vercel.app/api?type=waving&color=0:3B1728,45:9D526B,100:E9A7A7&height=220&section=header&text=FASHION%20HUB&fontSize=58&fontColor=FFF7F2&fontAlignY=38&desc=THE%20FIRST%20STEP%20IN%20MY%20WEB%20DEV%20JOURNEY&descAlignY=60&descSize=13&animation=fadeIn)
+![FASHION HUB animated banner](https://raw.githubusercontent.com/RehanShaik09/ecommerce-website/main/assets/readme-banner.svg)
 
 <div align="center">
 
